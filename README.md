@@ -2,7 +2,7 @@
 
 ![Image Order icon](ImageOrder.png)
 
-[下載 Windows 執行檔 · Download for Windows](./圖片排序改名.exe)
+[下載 Windows 執行檔 · Download for Windows](./ImageOrder.exe)
 
 ## 繁體中文
 
